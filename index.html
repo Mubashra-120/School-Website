@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <title>Professional Academy — School Website</title>
+  </head>
+
+  <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">SmartRoots Academy</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+          aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#admission">Admission</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faculty">Faculty</a></li>
+            <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+            <li class="nav-item"><a class="nav-link" href="#subjects">Subjects</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header id="home" class="hero-header">
+      <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="images/school.jpg" class="d-block w-100" alt="school campus">
+            <div class="carousel-caption text-start">
+              <h2 class="fw-bold">Welcome to <span class="highlight">SmartRoots Academy</span></h2>
+              <p>A place where curiosity meets excellence. Join a community committed to learning and leadership.</p>
+              <a class="btn btn-accent" href="#admission">Apply Now</a>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="images/pics2.avif" class="d-block w-100" alt="students learning">
+            <div class="carousel-caption">
+              <h2 class="fw-bold">Experienced Faculty</h2>
+              <p>Our teachers inspire — combining modern pedagogy with real-world experience.</p>
+              <a class="btn btn-outline-light" href="#faculty">Meet the Faculty</a>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+           <img src="images/books.jpg" class="d-block w-100" alt="SmartRoots holistic classroom">
+
+            <div class="carousel-caption text-end">
+              <h2 class="fw-bold">Holistic Curriculum</h2>
+              <p>Balanced academics, co-curriculars, and values-based learning for future-ready students.</p>
+              <a class="btn btn-accent" href="#subjects">View Subjects</a>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- ADMISSION -->
+      <section id="admission" class="bg-cream py-5">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="fw-bold text-charcoal mb-2">Admissions Open <span class="accent">2025</span></h2>
+            <p class="text-muted">Join <strong>SmartRoots Academy</strong> — where learning meets excellence and curiosity drives success.</p>
+            <hr class="w-25 mx-auto">
+          </div>
+
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+              <h4 class="fw-semibold mb-3 text-charcoal">Why Choose SmartRoots Academy?</h4>
+              <p class="text-muted mb-4">Our admissions process ensures that every student finds the right academic environment to grow, learn, and lead.</p>
+
+              <ul class="list-unstyled">
+                <li class="mb-2"><i class="fa-solid fa-check-circle text-accent me-2"></i> Streamlined online application</li>
+                <li class="mb-2"><i class="fa-solid fa-check-circle text-accent me-2"></i> Expert, caring teachers</li>
+                <li class="mb-2"><i class="fa-solid fa-check-circle text-accent me-2"></i> Merit-based scholarships</li>
+                <li class="mb-2"><i class="fa-solid fa-check-circle text-accent me-2"></i> Inclusive environment</li>
+              </ul>
+
+              <a href="#admissionForm" class="btn btn-accent px-4 py-2 fw-semibold mt-3">Start Your Application</a>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="card border-0 shadow-lg rounded-4">
+                <div class="card-body p-4">
+                  <h5 class="text-center mb-4 fw-semibold text-charcoal">Admission Form</h5>
+
+                  <form id="admissionForm" novalidate>
+                    <div class="row">
+                      <div class="col-md-6 mb-3">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" class="form-control" required>
+                      </div>
+                      <div class="col-md-6 mb-3">
+                        <label class="form-label">Date of Birth</label>
+                        <input type="date" class="form-control" required>
+                      </div>
+                    </div>
+
+                    <div class="row">
+                      <div class="col-md-6 mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="you@example.com" required>
+                      </div>
+                      <div class="col-md-6 mb-3">
+                        <label class="form-label">Phone</label>
+                        <input type="tel" class="form-control" placeholder="+92 300 0000000" required>
+                      </div>
+                    </div>
+
+                    <div class="mb-3">
+                      <label class="form-label">Grade</label>
+                      <select class="form-select" required>
+                        <option disabled selected>Choose Grade...</option>
+                        <option>KG</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option>
+                      </select>
+                    </div>
+
+                    <div class="mb-3">
+                      <label class="form-label">Address</label>
+                      <input type="text" class="form-control" required>
+                    </div>
+
+                    <div class="d-grid">
+                      <button type="submit" class="btn btn-accent fw-semibold py-2">Submit Application</button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+
+              <div class="modal fade" id="thankYouModal" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header border-0">
+                      <h5 class="modal-title">Application Received</h5>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                      <p>Thank you for applying. You will receive further information via email.</p>
+                    </div>
+                    <div class="modal-footer border-0">
+                      <button type="button" class="btn btn-accent" data-bs-dismiss="modal">Close</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FACULTY -->
+      <section id="faculty" class="py-5">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="fw-bold text-charcoal mb-2">Meet Our <span class="text-accent">Faculty</span></h2>
+            <p class="text-muted">Our team of passionate educators inspires students to explore, innovate, and excel every day.</p>
+            <hr class="w-25 mx-auto">
+          </div>
+
+          <div class="row g-4 justify-content-center">
+         
+            <div class="col-md-6 col-lg-4">
+              <div class="faculty-card h-100">
+                <div class="faculty-ribbon">English</div>
+                <div class="faculty-body">
+                  <img src="images/t1.png" class="faculty-photo" alt="Ayesha Khan">
+                  <h5 class="faculty-name">Mrs. Ayesha Khan</h5>
+                  <p class="faculty-subject">English Literature</p>
+                  <p class="faculty-quote">“I empower students to think critically and express ideas with clarity.”</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="faculty-card h-100">
+                <div class="faculty-ribbon">Mathematics</div>
+                <div class="faculty-body">
+                  <img src="images/t2.webp" class="faculty-photo" alt="Omar Siddiqui">
+                  <h5 class="faculty-name">Mr. Omar Siddiqui</h5>
+                  <p class="faculty-subject">Mathematics</p>
+                  <p class="faculty-quote">“Numbers tell a story — my goal is to help students love that story.”</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="faculty-card h-100">
+                <div class="faculty-ribbon">Science</div>
+                <div class="faculty-body">
+                  <img src="images/t3.jpg" class="faculty-photo" alt="Fatima Zubair">
+                  <h5 class="faculty-name">Ms. Fatima Zubair</h5>
+                  <p class="faculty-subject">Physics & Chemistry</p>
+                  <p class="faculty-quote">“Exploring the wonders of creation — one experiment at a time.”</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="faculty-card h-100">
+                <div class="faculty-ribbon">Computer Science</div>
+                <div class="faculty-body">
+                  <img src="images/te4.webp" class="faculty-photo" alt="Ali Rehman">
+                  <h5 class="faculty-name">Mr. Ali Rehman</h5>
+                  <p class="faculty-subject">Computer Science</p>
+                  <p class="faculty-quote">“I teach students to code, create, and innovate — the language of the future.”</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="faculty-card h-100">
+                <div class="faculty-ribbon">History</div>
+                <div class="faculty-body">
+                  <img src="images/t5.jpg" class="faculty-photo" alt="Sara Malik">
+                  <h5 class="faculty-name">Mrs. Sara Malik</h5>
+                  <p class="faculty-subject">History / Social Studies</p>
+                  <p class="faculty-quote">“Understanding the past builds wisdom for the future.”</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <div class="faculty-card h-100">
+                <div class="faculty-ribbon">Sports</div>
+                <div class="faculty-body">
+                  <img src="images/t6.webp" class="faculty-photo" alt="Bilal Ahmed">
+                  <h5 class="faculty-name">Mr. Bilal Ahmed</h5>
+                  <p class="faculty-subject">Physical Education</p>
+                  <p class="faculty-quote">“Discipline, teamwork, and fitness — building both body and chhttps://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=60aracter.”</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- VISION -->
+      <section id="vision" class="py-5 bg-cream">
+        <div class="container">
+          <h2 class="fw-bold text-center text-charcoal mb-2">Our <span class="text-accent">Vision</span></h2>
+          <p class="text-center text-muted mb-4">At <strong>SmartRoots Academy</strong>, education is more than learning — it's transformation.</p>
+          <hr class="w-25 mx-auto mb-5">
+          <p class="text-muted mx-auto" style="max-width:900px;line-height:1.9;font-size:1.05rem;text-align:justify;padding:0 20px;">
+            At <strong>SmartRoots Academy</strong>, our vision is to cultivate confident, compassionate, and forward-thinking learners
+            who approach the world with curiosity and integrity. We aim to create an environment that nurtures both intellectual
+            excellence and emotional intelligence — empowering students to lead with wisdom, creativity, and empathy.
+            <br><br>
+            Our mission is to provide a balanced education that inspires innovation and builds resilience. We encourage every
+            student to embrace challenges, think critically, and grow through collaboration and self-discovery.
+            <br><br>
+            We envision a future where our students become thoughtful leaders, global citizens, and agents of positive change.
+          </p>
+        </div>
+      </section>
+
+      <!-- SUBJECTS -->
+<section id="subjects" class="subjects-section py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-dark mb-2">Subjects <span class="text-success">Offered</span></h2>
+      <p class="text-muted">A comprehensive curriculum that cultivates academic excellence and creativity.</p>
+      <hr class="w-25 mx-auto">
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="subject-box">
+          <div class="subject-icon">
+            <i class="fa-solid fa-book-open"></i>
+          </div>
+          <h5>English</h5>
+          <p>Language development, grammar, comprehension, and literature that enhance communication and imagination.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="subject-box">
+          <div class="subject-icon">
+            <i class="fa-solid fa-calculator"></i>
+          </div>
+          <h5>Mathematics</h5>
+          <p>Problem-solving and logical reasoning skills through applied learning and analytical exercises.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="subject-box">
+          <div class="subject-icon">
+            <i class="fa-solid fa-flask"></i>
+          </div>
+          <h5>Science</h5>
+          <p>Hands-on discovery in Physics, Chemistry, and Biology to nurture curiosity and critical thinking.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="subject-box">
+          <div class="subject-icon">
+            <i class="fa-solid fa-laptop-code"></i>
+          </div>
+          <h5>Computer Science</h5>
+          <p>Building digital fluency, coding skills, and technological awareness for the modern era.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="subject-box">
+          <div class="subject-icon">
+            <i class="fa-solid fa-globe"></i>
+          </div>
+          <h5>Social Studies</h5>
+          <p>Exploring culture, history, and geography to shape responsible, informed global citizens.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="subject-box">
+          <div class="subject-icon">
+            <i class="fa-solid fa-dumbbell"></i>
+          </div>
+          <h5>Physical Education</h5>
+          <p>Fostering teamwork, discipline, and fitness through structured sports and physical training.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-md-6">
+            <h5 class="text-white">SmartRoots Academy</h5>
+            <p class="text-white small">Excellence in education. Inspiring future leaders.</p>
+            <p class="small"><i class="fa-solid fa-location-dot me-2"></i>H-Block, Lahore, Pakistan</p>
+            <p class="small"><i class="fa-solid fa-envelope me-2"></i>info@smartroots-academy.edu</p>
+            <p class="small"><i class="fa-solid fa-phone me-2"></i>+92 300 0000000</p>
+          </div>
+
+          <div class="col-md-3">
+            <h6 class="text-white">Quick Links</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#admission" class="footer-link ">Admission</a></li>
+              <li><a href="#faculty" class="footer-link">Faculty</a></li>
+              <li><a href="#vision" class="footer-link">Vision</a></li>
+              <li><a href="#subjects" class="footer-link">Subjects</a></li>
+            </ul>
+          </div>
+
+          <div class="col-md-3">
+            <h6 class="text-white">Follow Us</h6>
+            <p>
+              <a class="btn btn-sm btn-outline-light rounded-circle me-1" href="#"><i class="fab fa-facebook-f"></i></a>
+              <a class="btn btn-sm btn-outline-light rounded-circle me-1" href="#"><i class="fab fa-twitter"></i></a>
+              <a class="btn btn-sm btn-outline-light rounded-circle me-1" href="#"><i class="fab fa-instagram"></i></a>
+              <a class="btn btn-sm btn-outline-light rounded-circle" href="#"><i class="fab fa-linkedin-in"></i></a>
+            </p>
+          </div>
+        </div>
+
+        <hr class="my-4">
+
+        <div class="text-center small">
+          &copy; <span id="year"></span> SmartRoots Academy — All rights reserved.
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
